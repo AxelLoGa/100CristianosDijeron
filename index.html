@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>100 Cristianos Dijeron</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div class="app">
+  <header>
+    <h1>100 <span class="accent">Cristianos Dijeron</span></h1>
+    <div class="controls">
+      <button id="prev">⟵ Anterior</button>
+      <button id="random">🎲 Aleatorio</button>
+      <button id="next">Siguiente ⟶</button>
+      <button id="reset">🔁 Reiniciar Ronda</button>
+      <label class="lock"><input type="checkbox" id="lockClicks"> Bloquear clics</label>
+      <button id="peek">👁️ Ver respuestas</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="board">
+      <div class="quick"><span>Revelar:</span><div id="qbtns" class="qbtns"></div></div>
+      <div class="question" id="question">Cargando…</div>
+      <ul id="answers" class="answers"></ul>
+    </section>
+
+    <aside class="sidebar">
+      <div class="scores">
+        <h3>Marcador</h3>
+        <div class="teams">
+          <div class="team">
+            <span id="teamAName" contenteditable="true">Equipo A</span>
+            <div class="score" id="scoreA">0</div>
+            <div class="row">
+              <button data-team="A" class="award">🏆 Sumar ronda</button>
+              <button data-team="A" class="minus">➖ 10</button>
+              <button data-team="A" class="plus">➕ 10</button>
+            </div>
+          </div>
+          <div class="team">
+            <span id="teamBName" contenteditable="true">Equipo B</span>
+            <div class="score" id="scoreB">0</div>
+            <div class="row">
+              <button data-team="B" class="award">🏆 Sumar ronda</button>
+              <button data-team="B" class="minus">➖ 10</button>
+              <button data-team="B" class="plus">➕ 10</button>
+            </div>
+          </div>
+        </div>
+        <div class="round">Puntos de la ronda: <span id="roundPoints">0</span></div>
+      </div>
+      <div class="strikes">
+        <h3>Fallos</h3>
+        <div id="xContainer" class="xs"><span class="x">X</span><span class="x">X</span><span class="x">X</span></div>
+        <div class="row">
+          <button id="addX">❌ Añadir</button>
+          <button id="removeX">↩️ Quitar</button>
+          <button id="clearX">🧹 Limpiar</button>
+        </div>
+        <div class="row">
+          <button id="buzz">🔔 Buzzer</button>
+          <button id="ding">✅ Correcto</button>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-body">
+      <div class="modal-top"><h3>Respuestas</h3><button id="closeModal">✖</button></div>
+      <div id="peekList" class="peek-list"></div>
+      <small>Atajo: tecla P abre/cierra</small>
+    </div>
+  </div>
+
+  <footer><small>Hecho por <strong>Axel López</strong></small></footer>
+</div>
+
+<audio id="audio-buzz" src="sounds/buzzer.wav"></audio>
+<audio id="audio-ding" src="sounds/ding.wav"></audio>
+<script src="app.js"></script>
+</body>
+</html>

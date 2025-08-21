@@ -1,0 +1,30 @@
+
+body{margin:0;font-family:sans-serif;background:#0b1020;color:#eef}
+h1 .accent{color:#67e8f9}
+.app{max-width:1100px;margin:auto;padding:10px}
+.controls button{margin:2px}
+button{background:#1e2748;color:#eef;border:none;border-radius:6px;padding:6px 10px;cursor:pointer}
+button:hover{background:#27325a}
+main{display:grid;grid-template-columns:2fr 1fr;gap:10px}
+.board{background:#121834;border-radius:10px;padding:10px}
+.question{font-size:20px;font-weight:bold;margin:10px 0}
+.answers{list-style:none;padding:0;display:grid;gap:6px}
+.card{display:flex;justify-content:space-between;align-items:center;background:#0f1530;border-radius:8px;position:relative}
+.card .left{padding:6px 10px}
+.card .right{min-width:70px;text-align:center;background:#0b132b;padding:6px}
+.card .mask{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:#1a2450;color:#eee;font-weight:bold;cursor:pointer}
+.card.revealed .mask{display:none}
+.scores,.strikes{background:#121834;border-radius:10px;padding:10px;margin-bottom:10px}
+.team{background:#0f1530;border-radius:6px;padding:6px;margin-bottom:6px}
+.score{font-size:24px;font-weight:bold}
+.xs{font-size:28px}
+.x{opacity:.2}
+.x.active{opacity:1;color:#f55}
+.quick{margin-bottom:6px}
+.qbtns button{padding:4px 8px}
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center}
+.modal.hidden{display:none}
+.modal-body{background:#0f1530;padding:16px;border-radius:10px;max-width:600px;width:90%}
+.modal-top{display:flex;justify-content:space-between;align-items:center}
+.peek-item{display:flex;justify-content:space-between;padding:4px 8px;background:#0b132b;margin-bottom:4px;border-radius:6px}
