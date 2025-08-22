@@ -1,13 +1,13 @@
 [
   {
-    "question": "Algo que buscas un domingo antes de ir a la iglesia",
+    "question": "#1 Algo que buscas un domingo antes de ir a la iglesia",
     "answers": [
       {
         "text": "La Biblia",
         "points": 28
       },
       {
-        "text": "La ropa/tenis",
+        "text": "La ropa / Tenis",
         "points": 22
       },
       {
@@ -19,106 +19,106 @@
         "points": 12
       },
       {
-        "text": "Dinero/ofrenda",
+        "text": "Dinero / Ofrenda",
         "points": 10
       },
       {
-        "text": "Café/agua",
+        "text": "Café / Agua",
         "points": 8
       }
     ]
   },
   {
-    "question": "Una excusa clásica para llegar tarde al culto",
+    "question": "#2 Una excusa clásica para llegar tarde al culto",
     "answers": [
       {
-        "text": "No sonó la alarma",
+        "text": "No sonó la alarma / Me quedé dormido",
         "points": 30
       },
       {
-        "text": "Tráfico/Transporte",
+        "text": "Tráfico / Transporte",
         "points": 22
       },
       {
-        "text": "Me quedé dormido",
+        "text": "Familia/ Visitas / Acompañe a alguien ",
         "points": 18
       },
       {
-        "text": "Familia/acompañé a alguien",
+        "text": "No encontraba algo",
         "points": 12
       },
       {
-        "text": "No encontraba algo",
+        "text": "Clima / Llovía",
         "points": 10
       },
       {
-        "text": "Clima/Llovía",
+        "text": "Estaba enfermo",
         "points": 8
       }
     ]
   },
   {
-    "question": "Algo que no puede faltar en un servicio de alabanza",
+    "question": "#3 Algo que no puede faltar en la alabanza",
     "answers": [
       {
-        "text": "Guitarra",
+        "text": "Voz / Coros",
         "points": 30
       },
       {
-        "text": "Microfonos",
+        "text": "Guitarras",
         "points": 24
       },
       {
-        "text": "Voz/Coros",
+        "text": "Teclado / Piano",
         "points": 20
       },
       {
-        "text": "Teclado",
+        "text": "Micròfonos",
         "points": 16
       },
       {
-        "text": "Luces",
+        "text": "Himnarios / Proyector",
         "points": 10
       },
       {
-        "text": "Proyector/Imnarios",
+        "text": "Director de alabanza",
         "points": 8
       }
     ]
   },{
-    "question": "Una actividad que disfrutas después del servicio",
+    "question": "#4 Una actividad que disfrutas después del servicio",
     "answers": [
       {
-        "text": "Comer con amigos",
+        "text": "Comer con Hermanos / Amigos / Familia",
         "points": 32
       },
       {
-        "text": "Charlar con la congregación",
+        "text": "Charlar con la congregación / Convivir ",
         "points": 24
       },
       {
-        "text": "Estudiar la Biblia",
+        "text": "Jugar algún deporte",
         "points": 18
       },
       {
-        "text": "Descansar en casa",
+        "text": "Tomar café o refresco",
         "points": 14
       },
       {
-        "text": "Hacer servicio comunitario",
+        "text": "Descansar en casa",
         "points": 10
       },
       {
-        "text": "Jugar algún deporte",
+        "text": "Pasear / Salir con la familia",
         "points": 8
       }
     ]
   },
   {
-    "question": "Palabra mas utilizada en la biblia",
+    "question": "#5 Una palabra que escuchas mucho en la iglesia",
     "answers": [
       {
-        "text": "Dios",
+        "text": "Dios / Jesús / Jehova",
         "points": 47
       },
       {
@@ -126,20 +126,20 @@
         "points": 38
       },
       {
-        "text": "Señor",
+        "text": "Gloria a Dios",
         "points": 14
       },
       {
-        "text": "Jesús",
+        "text": "Señor",
         "points": 5
       },
       {
-        "text": "Jehova",
+        "text": "Aleluya",
         "points": 2
       }
     ]
   },{
-    "question": "Nombre popular femenino utilizado en la biblia",
+    "question": "#6 Nombre popular femenino utilizado en la biblia",
     "answers": [
       {
         "text": "Maria",
@@ -158,64 +158,68 @@
         "points": 18
       },
       {
-        "text": "Devora",
+        "text": "Ruth",
         "points": 7
       }
     ]
   },{
-    "question": "Nombre popular masculino utilizado en la biblia",
+    "question": "#7 Nombre popular masculino utilizado en la biblia",
     "answers": [
       {
-        "text": "David",
+        "text": "Jesús",
         "points": 30
       },
       {
-        "text": "Moisés",
+        "text": "David",
         "points": 25
       },
       {
-        "text": "Pedro",
+        "text": "Moisés",
         "points": 20
       },
       {
-        "text": "Pablo",
+        "text": "Adán",
         "points": 18
       },
       {
-        "text": "Juan",
+        "text": "Noé",
+        "points": 10
+      },
+      {
+        "text": "Abraham",
         "points": 7
       }
     ]
   },{
-    "question": "Algo que no puede faltar en un culto de jóvenes",
+    "question": "#8 Algo que no puede faltar en un culto de jóvenes",
     "answers": [
       {
-        "text": "Música",
+        "text": "Predicación",
         "points": 30
       },
       {
-        "text": "Juegos/ dinámicas",
+        "text": "Música",
         "points": 24
       },
       {
-        "text": "Testimonios",
+        "text": "Juegos / Dinámicas",
         "points": 20
       },
       {
-        "text": "Predicación breve",
+        "text": "Testimonios",
         "points": 16
       },
       {
-        "text": "Comida/snacks",
+        "text": "Comida / Snacks",
         "points": 10
       },
       {
-        "text": "Redes sociales",
+        "text": "Convivencia / Amistades",
         "points": 8
       }
     ]
   },{
-    "question": "Frace mas popular del pastor",
+    "question": "#9 Frase más popular del pastor",
     "answers": [
       {
         "text": "Ya mero terminamos",
@@ -226,7 +230,7 @@
         "points": 23
       },
       {
-        "text": "Este es el ultimo versiculo",
+        "text": "Este es el último versículo",
         "points": 19
       },
       {
@@ -234,36 +238,36 @@
         "points": 10
       },
       {
-        "text": "¿Cuantos dicen amen?",
+        "text": "¿Cuántos dicen amen?",
         "points": 6
       }
     ]
   },{
-    "question": "Profetas mas conocidos",
+    "question": "#10 Profetas más conocidos",
     "answers": [
       {
-        "text": "Samuel",
+        "text": "Elías",
         "points": 40
       },
       {
-        "text": "Elias",
+        "text": "Isaías",
         "points": 31
       },
       {
-        "text": "Eliseo",
+        "text": "Jeremías",
         "points": 15
       },
       {
-        "text": "Isaias",
+        "text": "Samuel",
         "points": 8
       },
       {
-        "text": "Jeremias",
+        "text": "Eliseo",
         "points": 6
       }
     ]
   },{
-    "question": "¿Que animal ocupo mas espacio en el arca de noe?",
+    "question": "#11 ¿Qué animal ocupó más espacio en el arca de Noé?",
     "answers": [
       {
         "text": "Elefante",
@@ -278,7 +282,7 @@
         "points": 18
       },
       {
-        "text": "Alce",
+        "text": "Rinoceronte",
         "points": 18
       },
       {
@@ -287,10 +291,10 @@
       }
     ]
   },{
-    "question": "¿Que milagro de la biblia te hubiese gustado ver?",
+    "question": "#12 ¿Qué milagro de la biblia te hubiese gustado ver?",
     "answers": [
       {
-        "text": "Panes/peces",
+        "text": "Jesús resucitado",
         "points": 32
       },
       {
@@ -298,11 +302,11 @@
         "points": 25
       },
       {
-        "text": "Caminar en el agua",
+        "text": "Panes y peces",
         "points": 21
       },
       {
-        "text": "Jesus resucitado",
+        "text": "Caminar en el agua",
         "points": 18
       },
       {
@@ -311,14 +315,14 @@
       }
     ]
   },{
-    "question": "Parejas mas conocidas de la biblia",
+    "question": "#13 Parejas más conocidas de la biblia",
     "answers": [
       {
-        "text": "Adan y Eva",
+        "text": "Adán y Eva",
         "points": 50
       },
       {
-        "text": "Abrham y Sara",
+        "text": "Abraham y Sara",
         "points": 34
       },
       {
@@ -331,18 +335,18 @@
       }
     ]
   },{
-    "question": "Ciudad mas conocida de la biblia",
+    "question": "#14 Ciudad más conocida de la biblia",
     "answers": [
       {
         "text": "Jerusalen",
         "points": 31
       },
       {
-        "text": "Jerico",
+        "text": "Jericó",
         "points": 25
       },
       {
-        "text": "Ninive",
+        "text": "Nínive",
         "points": 18
       },
       {
@@ -350,16 +354,16 @@
         "points": 14
       },
       {
-        "text": "Damasco",
+        "text": "Egipto",
         "points": 9
       },{
-        "text": "Betel",
+        "text": "Roma",
         "points": 3
       }
     ]
   },
   {
-    "question": "Libro mas leido de la biblia",
+    "question": "#15 Libro mas leído de la biblia",
     "answers": [
       {
         "text": "Salmos",
@@ -383,35 +387,7 @@
       }
     ]
   },{
-    "question": "Personaje biblico mas conocido",
-    "answers": [
-      {
-        "text": "Jesus",
-        "points": 61
-      },
-      {
-        "text": "Adan",
-        "points": 21
-      },
-      {
-        "text": "Maria",
-        "points": 8
-      },
-      {
-        "text": "Abraham",
-        "points": 5
-      },
-      {
-        "text": "Moises",
-        "points": 3
-      },
-      {
-        "text": "Eva",
-        "points": 2
-      }
-    ]
-  },{
-    "question": "Oficios más popular en la biblia",
+    "question": "#16 Oficios más popular en la biblia",
     "answers": [
       {
         "text": "Pescador",
@@ -422,20 +398,20 @@
         "points": 24
       },
       {
-        "text": "Soldado",
+        "text": "Pastor de ovejas",
         "points": 20
       },
       {
-        "text": "Cobrardor de impuestos",
+        "text": "Soldado",
         "points": 16
       },
       {
-        "text": "Copero",
+        "text": "Rey",
         "points": 10
       }
     ]
   },{
-    "question": "Algo que no puede faltar en un culto de niños",
+    "question": "#17 Algo que no puede faltar en un culto de niños",
     "answers": [
       {
         "text": "Cuentos biblicos",
@@ -463,7 +439,7 @@
       }
     ]
   },{
-    "question": "Plagas de egipto más recordadas",
+    "question": " #18 Plagas de egipto más recordadas",
     "answers": [
       {
         "text": "Muerte de los primogénitos",
@@ -487,7 +463,7 @@
       }
     ]
   },{
-    "question": "Animales más significativos en la biblia",
+    "question": "#19 Animales más significativos en la biblia",
     "answers": [
       {
         "text": "El cordero",
@@ -502,7 +478,7 @@
         "points": 20
       },
       {
-        "text": "El caballo",
+        "text": "El aguila",
         "points": 16
       },
       {
@@ -515,18 +491,18 @@
       }
     ]
   },{
-    "question": "Parábola más conocida",
+    "question": "#20 Parábola más conocida",
     "answers": [
       {
         "text": "El hijo pródigo",
         "points": 30
       },
       {
-        "text": "La Obeja perdida",
+        "text": "El buen samaritano",
         "points": 24
       },
       {
-        "text": "Las 10 virgenes",
+        "text": "La oveja perdida",
         "points": 20
       },
       {
@@ -534,16 +510,16 @@
         "points": 16
       },
       {
-        "text": "Los talentos",
+        "text": "Las 10 virgenes",
         "points": 10
       },
       {
-        "text": "El buen samaritano",
+        "text": "Los talentos",
         "points": 8
       }
     ]
   },{
-    "question": "¿Qué versiculos de la biblia son los mas memorizdos?",
+    "question": "#21 ¿Qué versiculos de la biblia son los mas memorizdos?",
     "answers": [
       {
         "text": "Juan 3:16 (por que de tal manera amó Dios al mundo...)",
@@ -556,31 +532,161 @@
       {
         "text": "Filipenses 4:13 (Todo lo puedo en Cristo que me fortalece)",
         "points": 18
+      },{
+        "text": "Génesis 1:1 (En el principio creó Dios los cielos y la tierra)",
+        "points": 16
       },
       {
-        "text": "Mateo 23:37 (Amarás a tu prójimo como a ti mismo)",
+        "text": "Mateo 22:39 (Amarás a tu prójimo como a ti mismo)",
         "points": 16
       }
     ]
   },{
-    "question": "Menciona un 'Yo soy' que dijo ell señor Jesus",
+    "question": "#22 Menciona un 'Yo soy' que dijo el señor Jesus",
     "answers": [
       {
-        "text": "El camino, la verdad y la vida",
+        "text": "Yo soy el camino, la verdad y la vida",
         "points": 39
       },
       {
-        "text": "El buen pastor",
+        "text": "Yo soy el buen pastor",
         "points": 21
       },
       {
-        "text": "La luz del mundo",
+        "text": "Yo soy la luz del mundo",
         "points": 18
       },
       {
-        "text": "La resureccion y la vida",
+        "text": "Yo soy La resureccion y la vida",
         "points": 16
+      }
+    ]
+  },{
+    "question": "#23 Personajes de la biblia que vivieron más años",
+    "answers": [
+      {
+        "text": "Matusalén 969 años",
+        "points": 40
+      },
+      {
+        "text": "Jared 962 Años",
+        "points": 25
+      },
+      {
+        "text": "Noé 950 Años",
+        "points": 20
+      },
+      {
+        "text": "Adan 930 Años",
+        "points": 15
+      },{
+        "text": "Set 912 Años",
+        "points": 10
+      }
+    ]
+  },
+  {
+    "question": "#24 Instrumentos mencionados en la biblia",
+    "answers": [
+      {
+        "text": "Arpa",
+        "points": 30
+      },
+      {
+        "text": "Trompeta",
+        "points": 24
+      },
+      {
+        "text": "Pandero",
+        "points": 20
+      },
+      {
+        "text": "Cítara",
+        "points": 16
+      },
+      {
+        "text": "Flauta",
+        "points": 10
+      }
+    ]
+  },{
+    "question":"#25 Frutas o alimentos mencionados en la biblia",
+    "answers": [
+      {
+        "text": "Uvas",
+        "points": 30
+      },{
+        "text": "Higos",
+        "points": 25
+      },
+      {
+        "text": "Olivas / Aceitunas",
+        "points": 20
+      },
+      {
+        "text": "Granadas",
+        "points": 16
+      },
+      {
+        "text": "Trigo / Pan",
+        "points": 10
+      },{
+        "text": "Miel",
+        "points": 8
+      }
+    ]
+  },{
+    "question": "#26 Montes importantes en la Biblia",
+    "answers": [
+      {
+        "text": "Monte Sinaí",
+        "points": 70
+      },
+      {
+        "text": "Monte de los olivos",
+        "points": 15
+      },
+      {
+        "text": "Monte Carmelo",
+        "points": 10
+      },
+      {
+        "text": "Monte Ararat",
+        "points": 5
+      },{
+        "text": "Monte de Sion",
+        "points": 3
+      }
+    ]
+  },{
+    "question": "#27 Histoias más contadas a los niños",
+    "answers": [
+      {
+        "text": "David y Goliat",
+        "points": 35
+      },
+      {
+        "text": "Daniel en el foso de los leones",
+        "points": 25
+      },
+      {
+        "text": "Jonás y el gran pez",
+        "points": 20
+      },
+      {
+        "text": "José y sus hermanos",
+        "points": 15
+      },{
+        "text": "Noé y el arca",
+        "points": 10
+      },{
+        "text": "Adan y eva",
+        "points": 5
+      },{
+        "text": "Moises liberando al pueblo",
+        "points": 3
       }
     ]
   }
 ]
+
